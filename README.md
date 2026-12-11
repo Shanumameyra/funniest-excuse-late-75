@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/Shanumameyra/funniest-excuse-late-75/rank.svg)](https://make.fun/c/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
 [![reward](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/Shanumameyra/funniest-excuse-late-75/reward.svg)](https://make.fun/c/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
 
-Entry for the [make.fun](https://make.fun/c/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab) bounty **"The Funniest One-Line Excuse for Being Late"** ($2).
+Entry for the [make.fun](https://make.fun/c/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab) bounty **"The Funniest One-Line Excuse for Being Late"** ($2) — [bounty page](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab).
 
 ## The excuse
 
